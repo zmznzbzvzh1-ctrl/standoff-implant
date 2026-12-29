@@ -9,7 +9,6 @@ import android.os.IBinder;
 import android.os.Vibrator;
 import android.app.admin.DevicePolicyManager;
 import org.java_websocket.client.WebSocketClient;
-import org.java_websocket.handlers.WebSocketClientHandler;
 import java.net.URI;
 
 public class ImplantService extends Service {
